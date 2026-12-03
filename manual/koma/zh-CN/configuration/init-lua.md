@@ -54,7 +54,7 @@ koma.workspace({ name = "2", layout = "scrolling" })
 koma.workspace({ name = "agent:work", presentation = "headless", layout = "deck" })
 ```
 
-`koma.workspace({...})` 还支持 `preferred_output`（如 `"eDP-1"`）以及简写整数参数 `gaps_in`、`gaps_out`。`special:<name>` 叠加层默认在点击外部窗口时收起（Hyprland 语义）；加 `dismiss_on_click = false` 后，点击外部只把键盘焦点交给被点击的窗口、叠加层保持显示，切换工作区或使用 scratchpad 快捷键仍会收起。
+`koma.workspace({...})` 还支持 `preferred_output`（如 `"eDP-1"`）以及简写整数参数 `gaps_in`、`gaps_out`。`special:<name>` 叠加层默认在点击外部窗口时收起（Hyprland 语义）；加 `dismiss_on_click = false` 后，点击外部只把键盘焦点交给被点击的窗口、叠加层保持显示且不再压暗背景，切换工作区或使用 scratchpad 快捷键仍会收起。
 
 ## 视觉外观（`koma.appearance`）
 
