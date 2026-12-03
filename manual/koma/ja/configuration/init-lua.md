@@ -54,7 +54,7 @@ koma.workspace({ name = "2", layout = "scrolling" })
 koma.workspace({ name = "agent:work", presentation = "headless", layout = "deck" })
 ```
 
-`koma.workspace({...})` では `preferred_output`（`"eDP-1"` 等のコネクタ名）や整数指定の `gaps_in` / `gaps_out` も使用できます。
+`koma.workspace({...})` では `preferred_output`（`"eDP-1"` 等のコネクタ名）や整数指定の `gaps_in` / `gaps_out` も使用できます。`special:<name>` オーバーレイは既定で外側のウィンドウをクリックすると閉じます（Hyprland のセマンティクス）。`dismiss_on_click = false` を指定すると、クリックしたウィンドウにキーボードフォーカスを移したままオーバーレイを表示し続けます（ワークスペース切り替えや scratchpad トグルでは閉じます）。
 
 ## 外観（`koma.appearance`）
 

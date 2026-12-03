@@ -54,7 +54,7 @@ koma.workspace({ name = "2", layout = "scrolling" })
 koma.workspace({ name = "agent:work", presentation = "headless", layout = "deck" })
 ```
 
-`koma.workspace({...})` also accepts `preferred_output` (connector name such as `"eDP-1"`) and shorthand `gaps_in` / `gaps_out` integer fields.
+`koma.workspace({...})` also accepts `preferred_output` (connector name such as `"eDP-1"`) and shorthand `gaps_in` / `gaps_out` integer fields. A `special:<name>` overlay closes on any click that lands on a window outside it (Hyprland semantics); add `dismiss_on_click = false` to keep it drawn while the click still focuses the window beneath — workspace switches and the scratchpad toggle still hide it.
 
 ## Appearance (`koma.appearance`)
 

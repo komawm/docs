@@ -133,6 +133,8 @@ koma.workspace({
 
 ```
 
+`dismiss_on_click = false` on a `special:<name>` workspace keeps the overlay drawn when a pointer click lands on a window outside it: the click still focuses and raises that window, and keyboard focus follows it, but the overlay is not hidden. The default is `true`, which is Hyprland's semantics (any click outside the overlay closes it). Workspace switches (`focus_workspace`, `focus_output`), `scratchpad.toggle` and programmatic window activation always dismiss the overlay regardless of the flag. It is applied when the workspace is created and again on config reload.
+
 `persistent = true` opts one workspace out of bar hiding: Koma reports empty workspaces as `hidden` in `ext-workspace-v1`, so a bar with `ignore-hidden: true` lists only the workspaces in use unless the workspace is marked persistent (see `IPC_SPEC.md` §5.7). It is applied on creation and on config reload.
 
 ### 2.3 Input Devices & Visual Appearance (`koma.input`, `koma.device`, `koma.appearance`)
